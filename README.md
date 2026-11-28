@@ -36,9 +36,9 @@ The project uses Python for data cleaning and exploratory analysis, MySQL for qu
 
 The interactive dashboard presents restaurant distribution, average ratings, listed prices, estimated delivery times, and food-type comparisons across cities.
 
-![SwiggyScope Dashboard](SwiggyScope%20Dashboard%20Screenshot.png)
+![SwiggyScope Dashboard](screenshots/SwiggyScope_Dashboard.png)
 
-[View Dashboard PDF](SwiggyScope.pdf)
+[View Dashboard PDF](dashboard/SwiggyScope.pdf)
 
 ## Repository Structure
 
